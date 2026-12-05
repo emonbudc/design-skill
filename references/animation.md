@@ -467,7 +467,7 @@ alone.
 
 ## 11. Parallax libraries — which one, when
 
-Parallax is on by default for landing pages and web home pages: include it without asking, unless the brief says "no parallax" for that page. Honour `prefers-reduced-motion` and WCAG AA throughout. Choose by the job, and install the library as part of the build if it is not already in that project:
+Parallax is on by default for landing pages and web home pages: include it without asking, unless the brief says "no parallax" for that page. Honour `prefers-reduced-motion` and WCAG AA throughout. Choose by the job when building a page, and install the full set as part of the build if it is not already in that project:
 
 | Library | Version | Use it when |
 | --- | --- | --- |
@@ -477,7 +477,7 @@ Parallax is on by default for landing pages and web home pages: include it witho
 | gsap (ScrollTrigger) | 3.15.1 | Complex, cinematic, or pinned sections |
 | rellax | 1.12.1 | Very light vanilla parallax |
 
-Install: `npm install gsap locomotive-scroll react-scroll-parallax rellax simple-parallax-js` — then use only the one the page needs. Never crop or shift an image out of its frame for a parallax effect (see the hard rules in `SKILL.md`).
+Install all five: `npm install gsap locomotive-scroll react-scroll-parallax rellax simple-parallax-js`. Never crop or shift an image out of its frame for a parallax effect (see the hard rules in `SKILL.md`).
 
 To reproduce the exact installed set, use this `package.json` (pinned versions):
 
@@ -500,5 +500,5 @@ How to install, step by step:
 1. Install Node.js (it includes npm) if it is not on the machine. Check with `node -v` and `npm -v` — both must print a version.
 2. Open a terminal in the project folder.
 3. Save the `package.json` above in that folder (or run `npm init -y` first to create one), then run `npm install` — npm reads the file and installs the exact pinned versions into `node_modules/`. Or install in one line without the file: `npm install gsap locomotive-scroll react-scroll-parallax rellax simple-parallax-js`.
-4. Import only the library the page needs, e.g. `import LocomotiveScroll from 'locomotive-scroll'`, or for GSAP `import gsap from 'gsap'` plus `import { ScrollTrigger } from 'gsap/ScrollTrigger'` and `gsap.registerPlugin(ScrollTrigger)`.
-5. Do not install all five if the page needs only one — install the one the job needs, nothing more.
+4. Install all five libraries — the guide installs the full set, so any page can use any of them.
+5. Each page imports only the library it uses, e.g. `import LocomotiveScroll from 'locomotive-scroll'`, or for GSAP `import gsap from 'gsap'` plus `import { ScrollTrigger } from 'gsap/ScrollTrigger'` and `gsap.registerPlugin(ScrollTrigger)`.
