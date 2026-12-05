@@ -1,4 +1,9 @@
+![design-skill — a design skill for AI coding agents](assets/banner.webp)
+
 # design-skill
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/emonbudc/design-skill.svg)](https://github.com/emonbudc/design-skill/stargazers)
 
 A design skill for AI coding agents — distinctive, intentional visual design and web animation, distilled from three public sources into one self-contained repo.
 
@@ -28,6 +33,8 @@ design-skill/
 ├── README.md
 ├── LICENSE
 ├── SKILL.md
+├── assets/
+│   └── banner.webp
 ├── references/
 │   ├── design-systems.md
 │   ├── animation.md
