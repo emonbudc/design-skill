@@ -494,3 +494,11 @@ To reproduce the exact installed set, use this `package.json` (pinned versions):
   }
 }
 ```
+
+How to install, step by step:
+
+1. Install Node.js (it includes npm) if it is not on the machine. Check with `node -v` and `npm -v` — both must print a version.
+2. Open a terminal in the project folder.
+3. Save the `package.json` above in that folder (or run `npm init -y` first to create one), then run `npm install` — npm reads the file and installs the exact pinned versions into `node_modules/`. Or install in one line without the file: `npm install gsap locomotive-scroll react-scroll-parallax rellax simple-parallax-js`.
+4. Import only the library the page needs, e.g. `import LocomotiveScroll from 'locomotive-scroll'`, or for GSAP `import gsap from 'gsap'` plus `import { ScrollTrigger } from 'gsap/ScrollTrigger'` and `gsap.registerPlugin(ScrollTrigger)`.
+5. Do not install all five if the page needs only one — install the one the job needs, nothing more.
