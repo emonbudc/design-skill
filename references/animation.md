@@ -464,3 +464,17 @@ alone.
 - ASCII cannot render scripts whose characters are not in the ramp,
   and resampling an image to a grid loses fidelity — treat it as a
   novelty or loader effect, not a content renderer.
+
+## 11. Parallax libraries — which one, when
+
+Parallax is on by default for landing pages and web home pages: include it without asking, unless the brief says "no parallax" for that page. Honour `prefers-reduced-motion` and WCAG AA throughout. Choose by the job, and install the library as part of the build if it is not already in that project:
+
+| Library | Version | Use it when |
+| --- | --- | --- |
+| locomotive-scroll | 5.1.1 | Vanilla pages — the default first choice for smooth scroll and parallax |
+| react-scroll-parallax | 3.5.0 | React pages |
+| simple-parallax-js | 7.0.1 | Image-only parallax |
+| gsap (ScrollTrigger) | 3.15.1 | Complex, cinematic, or pinned sections |
+| rellax | 1.12.1 | Very light vanilla parallax |
+
+Install: `npm install gsap locomotive-scroll react-scroll-parallax rellax simple-parallax-js` — then use only the one the page needs. Never crop or shift an image out of its frame for a parallax effect (see the hard rules in `SKILL.md`).
