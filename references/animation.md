@@ -478,3 +478,19 @@ Parallax is on by default for landing pages and web home pages: include it witho
 | rellax | 1.12.1 | Very light vanilla parallax |
 
 Install: `npm install gsap locomotive-scroll react-scroll-parallax rellax simple-parallax-js` — then use only the one the page needs. Never crop or shift an image out of its frame for a parallax effect (see the hard rules in `SKILL.md`).
+
+To reproduce the exact installed set, use this `package.json` (pinned versions):
+
+```json
+{
+  "name": "parallax-tools",
+  "private": true,
+  "dependencies": {
+    "gsap": "3.15.1",
+    "locomotive-scroll": "5.1.1",
+    "react-scroll-parallax": "3.5.0",
+    "rellax": "1.12.1",
+    "simple-parallax-js": "7.0.1"
+  }
+}
+```
