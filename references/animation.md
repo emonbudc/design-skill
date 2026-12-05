@@ -3,7 +3,7 @@
 Practical motion rules for the web. Values are exact where the sources
 state them; everything else is a rule, not a suggestion.
 
-Sources distilled here: GSAP web motion, 60fps performance, page
+This file covers: GSAP web motion, 60fps performance, page
 transitions, accessible animation, micro-interactions, glassmorphism,
 SVG animation, Lottie, and ASCII animation.
 

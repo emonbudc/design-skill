@@ -1,6 +1,6 @@
 # Animation Library Index
 
-A category-by-category index of 118 animation libraries, tools, books, and video channels, distilled from the awesome-web-animation curated list. Use it to pick a tool for a job, not to collect tools. One line per entry; check the project's own docs before adopting anything.
+A category-by-category index of 118 animation libraries, tools, books, and video channels. Use it to pick a tool for a job, not to collect tools. One line per entry.
 
 ## SVG — 9
 

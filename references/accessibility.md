@@ -1,7 +1,6 @@
 # Accessibility — WCAG 2.2 AA and Self-Critique
 
-General guidance distilled from the 67 style skills, the web-animation
-skills, and the audit of the two existing design skills. No
+General guidance. No
 project-specific rules here — these apply to any interface.
 
 ## 1. WCAG 2.2 AA essentials

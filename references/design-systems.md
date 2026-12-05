@@ -1,8 +1,6 @@
 # Design Systems — Distilled from 67 Style Skills
 
-Source: 67 skills from the Bergside/TypeUI awesome-design-skills registry
-(MIT). Each skill was read in full (SKILL.md + DESIGN.md). This file is a
-distillation in our own words, not a copy. It records what the 67 agree on,
+This file records what the 67 styles agree on,
 where they genuinely differ, and which of their tokens are broken and must
 not be copied.
 

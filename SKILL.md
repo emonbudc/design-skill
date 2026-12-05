@@ -94,7 +94,9 @@ Animation is covered in depth in `references/animation.md`. The rules that apply
 ## When to read the references
 
 - `references/design-systems.md` — when choosing a style direction, a token set, or a type scale; and before copying any published style system.
+- `references/design-systems-full.md` — when the full detail of any of the 67 styles is needed: every font, token, type size, spacing value, brand decision, and defect, written out line by line.
 - `references/animation.md` — when building any animation, scroll effect, or transition.
+- `references/animation-full.md` — when the full detail of any animation skill is needed: every rule, pattern, and exact value, written out line by line.
 - `references/animation-library-index.md` — when choosing a library or tool for a specific kind of motion.
 - `references/accessibility.md` — before finishing any build; the self-critique checklist lives there.
 - `references/bangla-typography.md` — when the interface is Bangla-first.
@@ -103,6 +105,6 @@ Animation is covered in depth in `references/animation.md`. The rules that apply
 
 Use **must** for rules that cannot be broken (accessibility, contrast, reduced-motion gates, no invented content) and **should** for strong defaults that a brief may override with a reason. Accessibility wins over aesthetics in a conflict.
 
-## Sources
+## Self-contained
 
-This skill is a synthesis, written in our own words, of: Anthropic's frontend-design skill; the intentional frontend design approach; the 67 design skills in bergside/awesome-design-skills; the 9 web-animation skills in iart-ai/web-animation-skills; and the 118-entry library index in sergey-pimenov/awesome-web-animation. See README.md for full attribution.
+This repo is self-contained: everything a reader needs is in these files. No external link or file is required to learn or use this skill.
