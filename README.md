@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.webp" width="120" alt="design-skill logo"></p>
+
 ![design-skill — a design skill for AI coding agents](assets/banner.webp)
 
 # design-skill
@@ -34,6 +36,7 @@ design-skill/
 ├── LICENSE
 ├── SKILL.md
 ├── assets/
+│   ├── logo.webp
 │   └── banner.webp
 ├── references/
 │   ├── design-systems.md
