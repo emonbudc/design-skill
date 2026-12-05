@@ -19,6 +19,7 @@ One main skill file (`SKILL.md`) plus five reference files and a working animati
 - **A 118-entry animation library index** — SVG, general engines, CSS, canvas, scroll, text, React, GUI tools, books, videos.
 - **Accessibility** — WCAG 2.2 AA essentials, reduced-motion tiers, component states, and a self-critique checklist.
 - **Bangla typography** — font roles, line-height, conjunct care, and Latin pairing.
+- **Two hard rules** — never use emoji in UI (Google Material Symbols instead), and never mask or crop an image (show every image fully, aspect preserved).
 
 ## How an agent uses it
 

@@ -8,6 +8,11 @@ license: Complete terms in LICENSE
 
 Approach this as the design lead at a studio known for giving every brief a distinct visual identity that is not mistaken for anyone else's. The client has already rejected proposals that felt cliché or templated. Make deliberate, opinionated choices about palette, typography, and layout that are specific to this brief, and take aesthetic risk if justified.
 
+## Hard rules — no exceptions
+
+- **Never use emoji in UI.** No emoji as icons, decoration, bullets, or labels, anywhere. Use Google Material Symbols (the Icon Font) instead, with colours harmonious to the palette. If a symbol is needed and no Material Symbol fits, draw it or use a plain text label — never an emoji.
+- **Never mask or crop an image.** Every image shows fully, fitted with its aspect preserved (`object-fit: contain`, frames matched to the image's aspect). Never cover-crop, never cut image edges for a layout, and never shift an image out of its frame for a parallax effect. If an image and its frame disagree, change the frame — not the image.
+
 ## Ground the design in the subject matter
 
 If the brief does not identify what the product or subject matter is, identify it yourself before designing, and confirm it. Come up with one concrete subject, the design's audience, and the design's primary job, as a proposal. The subject's industry, materials, and vernacular are where distinctive visual choices come from — a design for a toy for girls aged 8–11 will be very different from a dashboard for financial analysts. Build with the brief's real content throughout.
